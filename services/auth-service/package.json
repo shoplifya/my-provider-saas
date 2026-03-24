@@ -1,0 +1,33 @@
+{
+  "name": "@provider/auth-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Authentication & Authorization Service - JWT, OAuth, RBAC",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "joi": "^17.11.0",
+    "@provider/types": "workspace:*",
+    "@provider/config": "workspace:*",
+    "@provider/logger": "workspace:*",
+    "@provider/utils": "workspace:*",
+    "@provider/db-client": "workspace:*",
+    "@provider/event-bus": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.5",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3"
+  }
+}

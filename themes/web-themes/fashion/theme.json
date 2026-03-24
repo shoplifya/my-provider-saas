@@ -1,0 +1,45 @@
+{
+  "id": "theme_fashion_default",
+  "name": "Fashion Default",
+  "description": "Modern fashion store theme with product galleries and lookbook support",
+  "storeType": "fashion",
+  "version": "1.0.0",
+  "colors": {
+    "primary": "#1a1a2e",
+    "secondary": "#e94560",
+    "accent": "#16213e",
+    "background": "#ffffff",
+    "surface": "#f8f9fa",
+    "text": "#1a1a2e",
+    "textMuted": "#6c757d"
+  },
+  "typography": {
+    "headingFont": "Playfair Display",
+    "bodyFont": "Inter",
+    "baseFontSize": "16px"
+  },
+  "layout": {
+    "containerWidth": "1200px",
+    "gridColumns": 4,
+    "productCardStyle": "minimal",
+    "headerStyle": "transparent"
+  },
+  "features": [
+    "product_gallery",
+    "size_guide",
+    "color_swatches",
+    "wishlist",
+    "lookbook",
+    "instagram_feed"
+  ],
+  "pages": [
+    "home",
+    "catalog",
+    "product_detail",
+    "cart",
+    "checkout",
+    "lookbook",
+    "about",
+    "contact"
+  ]
+}

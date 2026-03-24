@@ -1,0 +1,14 @@
+{
+  "name": "@provider/settings-app",
+  "version": "1.0.0",
+  "description": "Settings micro-frontend - Store settings, domain, payment gateways, subscriptions",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8"
+  }
+}

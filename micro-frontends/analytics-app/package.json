@@ -1,0 +1,14 @@
+{
+  "name": "@provider/analytics-app",
+  "version": "1.0.0",
+  "description": "Analytics micro-frontend - Event tracking, pixel management, and reports",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8"
+  }
+}

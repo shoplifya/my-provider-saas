@@ -1,0 +1,57 @@
+#############################################
+# Multi-stage Dockerfile for Node.js services
+#
+# Build args:
+#   SERVICE_NAME - Name of the service
+#   SERVICE_DIR  - Path to service directory
+#############################################
+
+# Stage 1: Build
+FROM node:18-alpine AS builder
+
+ARG SERVICE_DIR
+
+RUN corepack enable && corepack prepare pnpm@8.15.1 --activate
+
+WORKDIR /app
+
+# Copy workspace config
+COPY package.json pnpm-workspace.yaml pnpm-lock.yaml* .npmrc ./
+COPY tsconfig.base.json ./
+
+# Copy packages
+COPY packages/ ./packages/
+
+# Copy the specific service
+COPY ${SERVICE_DIR}/ ./${SERVICE_DIR}/
+
+# Install dependencies
+RUN pnpm install --frozen-lockfile || pnpm install
+
+# Build packages first, then service
+RUN pnpm --filter './packages/**' run build || true
+RUN pnpm --filter "./${SERVICE_DIR}" run build || true
+
+# Stage 2: Production
+FROM node:18-alpine AS production
+
+ARG SERVICE_DIR
+ARG SERVICE_NAME
+
+RUN corepack enable && corepack prepare pnpm@8.15.1 --activate
+
+WORKDIR /app
+
+# Copy built artifacts
+COPY --from=builder /app/package.json /app/pnpm-workspace.yaml /app/.npmrc ./
+COPY --from=builder /app/packages/ ./packages/
+COPY --from=builder /app/${SERVICE_DIR}/ ./${SERVICE_DIR}/
+COPY --from=builder /app/node_modules/ ./node_modules/
+
+WORKDIR /app/${SERVICE_DIR}
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
+  CMD wget --no-verbose --tries=1 --spider http://localhost:${PORT:-3000}/health || exit 1
+
+CMD ["node", "dist/index.js"]

@@ -1,0 +1,14 @@
+{
+  "name": "@provider/store-builder-app",
+  "version": "1.0.0",
+  "description": "Store Builder micro-frontend - Create and manage stores",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8"
+  }
+}

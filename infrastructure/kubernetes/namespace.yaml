@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: provider-saas
+  labels:
+    app: provider-saas
+    environment: production

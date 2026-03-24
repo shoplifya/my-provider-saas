@@ -1,0 +1,35 @@
+{
+  "name": "@provider/api-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API Gateway - Routes requests to microservices with auth, rate limiting, and tenant resolution",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.4",
+    "http-proxy-middleware": "^2.0.6",
+    "compression": "^1.7.4",
+    "@provider/types": "workspace:*",
+    "@provider/config": "workspace:*",
+    "@provider/logger": "workspace:*",
+    "@provider/utils": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/compression": "^1.7.5",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "theme_booking_default",
+  "name": "Booking Default",
+  "description": "Service booking theme with calendar, availability, and scheduling",
+  "storeType": "booking",
+  "version": "1.0.0",
+  "colors": {
+    "primary": "#5f27cd",
+    "secondary": "#ff9f43",
+    "accent": "#54a0ff",
+    "background": "#ffffff",
+    "surface": "#f8f9fa",
+    "text": "#2c3e50",
+    "textMuted": "#7f8c8d"
+  },
+  "features": [
+    "service_listing",
+    "availability_calendar",
+    "online_booking",
+    "booking_confirmation",
+    "staff_profiles",
+    "review_system"
+  ],
+  "pages": [
+    "home",
+    "services",
+    "book_appointment",
+    "my_bookings",
+    "reviews",
+    "about",
+    "contact"
+  ]
+}

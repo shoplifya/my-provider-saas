@@ -1,0 +1,24 @@
+{
+  "name": "@provider/event-bus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Event bus for inter-service communication using RabbitMQ",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.3",
+    "@provider/types": "workspace:*",
+    "@provider/logger": "workspace:*",
+    "@provider/config": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/amqplib": "^0.10.4"
+  }
+}

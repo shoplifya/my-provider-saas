@@ -1,0 +1,71 @@
+/* ============================================
+   Fashion Store Theme - Default
+   ============================================ */
+
+:root {
+  --primary: #1a1a2e;
+  --secondary: #e94560;
+  --accent: #16213e;
+  --bg: #ffffff;
+  --surface: #f8f9fa;
+  --text: #1a1a2e;
+  --text-muted: #6c757d;
+  --heading-font: 'Playfair Display', serif;
+  --body-font: 'Inter', sans-serif;
+}
+
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.product-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+.product-info {
+  padding: 1rem 0;
+}
+
+.product-name {
+  font-family: var(--heading-font);
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.product-price {
+  color: var(--secondary);
+  font-weight: 600;
+}
+
+/* Hero Banner */
+.hero-banner {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+}
+
+.hero-title {
+  font-family: var(--heading-font);
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}

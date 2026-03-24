@@ -1,0 +1,42 @@
+{
+  "id": "theme_restaurant_default",
+  "name": "Restaurant Default",
+  "description": "Restaurant theme with menu categories, ordering, and reservation system",
+  "storeType": "restaurant",
+  "version": "1.0.0",
+  "colors": {
+    "primary": "#c0392b",
+    "secondary": "#f39c12",
+    "accent": "#27ae60",
+    "background": "#fefefe",
+    "surface": "#f5f5f5",
+    "text": "#2c3e50",
+    "textMuted": "#7f8c8d"
+  },
+  "typography": {
+    "headingFont": "Poppins",
+    "bodyFont": "Open Sans",
+    "baseFontSize": "16px"
+  },
+  "layout": {
+    "containerWidth": "1100px",
+    "menuStyle": "categorized",
+    "headerStyle": "sticky"
+  },
+  "features": [
+    "menu_categories",
+    "online_ordering",
+    "table_reservation",
+    "delivery_tracking",
+    "allergen_info",
+    "daily_specials"
+  ],
+  "pages": [
+    "home",
+    "menu",
+    "reservations",
+    "order_online",
+    "about",
+    "contact"
+  ]
+}

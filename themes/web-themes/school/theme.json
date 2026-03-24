@@ -1,0 +1,34 @@
+{
+  "id": "theme_school_default",
+  "name": "School Default",
+  "description": "Educational institution theme with enrollment and course management",
+  "storeType": "school",
+  "version": "1.0.0",
+  "colors": {
+    "primary": "#2d3436",
+    "secondary": "#6c5ce7",
+    "accent": "#00cec9",
+    "background": "#ffffff",
+    "surface": "#f5f6fa",
+    "text": "#2d3436",
+    "textMuted": "#636e72"
+  },
+  "features": [
+    "enrollment_forms",
+    "course_catalog",
+    "schedule_viewer",
+    "fee_management",
+    "student_portal",
+    "announcements"
+  ],
+  "pages": [
+    "home",
+    "courses",
+    "enrollment",
+    "schedule",
+    "fees",
+    "announcements",
+    "about",
+    "contact"
+  ]
+}

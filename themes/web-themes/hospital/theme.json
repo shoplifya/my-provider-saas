@@ -1,0 +1,43 @@
+{
+  "id": "theme_hospital_default",
+  "name": "Hospital Default",
+  "description": "Healthcare theme with appointment booking and department management",
+  "storeType": "hospital",
+  "version": "1.0.0",
+  "colors": {
+    "primary": "#0077b6",
+    "secondary": "#00b4d8",
+    "accent": "#48cae4",
+    "background": "#ffffff",
+    "surface": "#f0f8ff",
+    "text": "#023e8a",
+    "textMuted": "#6c757d"
+  },
+  "typography": {
+    "headingFont": "Roboto",
+    "bodyFont": "Roboto",
+    "baseFontSize": "16px"
+  },
+  "layout": {
+    "containerWidth": "1200px",
+    "headerStyle": "professional"
+  },
+  "features": [
+    "appointment_booking",
+    "department_listing",
+    "doctor_profiles",
+    "patient_portal",
+    "emergency_info",
+    "health_blog"
+  ],
+  "pages": [
+    "home",
+    "departments",
+    "doctors",
+    "appointments",
+    "patient_portal",
+    "about",
+    "contact",
+    "emergency"
+  ]
+}
